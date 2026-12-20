@@ -1,0 +1,107 @@
+{
+  "username": "anshucodeslife",
+  "headerName": "ANSHU",
+  "role": "Full stack developer",
+  "location": "Mumbai, India",
+  "photo": {
+    "file": "avatar.png",
+    "grid": 56,
+    "crop": {
+      "left": 0.211,
+      "top": 0.03,
+      "size": 0.52
+    },
+    "mask": "auto",
+    "bgTolerance": 6,
+    "contrast": 0,
+    "shading": "linear"
+  },
+  "about": [
+    {
+      "message": "explore: AI tools that make work simpler across different fields",
+      "date": "today"
+    },
+    {
+      "message": "learn: automation and generative AI",
+      "date": "this week"
+    },
+    {
+      "message": "ship: end-to-end solutions, from idea to deployment",
+      "date": "ongoing"
+    },
+    {
+      "message": "init: started building in 2nd year of college",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    "HTML5",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Three.js",
+    "Framer",
+    "Node.js",
+    "Express",
+    "Python",
+    "MySQL",
+    "MongoDB",
+    "PostgreSQL",
+    "XML",
+    "AWS",
+    "Git",
+    "GitHub",
+    "VS Code"
+  ],
+  "projects": [
+    {
+      "name": "Anshu-singh-portfolio",
+      "link": "https://github.com/anshucodeslife/Anshu-singh-portfolio",
+      "description": "My personal portfolio site with projects and contact details.",
+      "language": "JavaScript",
+      "tags": [
+        "portfolio",
+        "web"
+      ]
+    },
+    {
+      "name": "IndiaPostOfficeFinder",
+      "link": "https://github.com/anshucodeslife/IndiaPostOfficeFinder",
+      "description": "Look up Indian post offices by PIN code.",
+      "language": "JavaScript",
+      "tags": [
+        "api",
+        "search"
+      ]
+    },
+    {
+      "name": "Javac-Payroll---Shivam",
+      "link": "https://github.com/anshucodeslife/Javac-Payroll---Shivam",
+      "description": "A payroll management system written in Java.",
+      "language": "Java",
+      "tags": [
+        "java",
+        "desktop"
+      ]
+    },
+    {
+      "name": "medstock-assistant",
+      "link": "https://github.com/anshucodeslife/medstock-assistant",
+      "description": "An assistant for tracking medicine stock.",
+      "language": "Python",
+      "tags": [
+        "python",
+        "inventory"
+      ]
+    }
+  ],
+  "links": {
+    "instagram": "",
+    "github": "https://github.com/anshucodeslife",
+    "linkedin": "https://www.linkedin.com/in/itsanshusingh/",
+    "email": "itsanshursingh@gmail.com"
+  },
+  "tagline": "Websites, software, apps & deployment: end-to-end solutions"
+}
